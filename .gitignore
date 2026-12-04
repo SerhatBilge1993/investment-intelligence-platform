@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Node
+node_modules/
+.vite/
+frontend/dist/
+
+# Environment files and keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.agekey
+
+# Personal data: never commit real broker exports, databases or dumps
+data/
+imports/
+exports/
+*.parquet
+*.sqlite
+*.db
+*.dump
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
