@@ -1,0 +1,10 @@
+Datum;Konto;Typ av transaktion;Värdepapper/beskrivning;Antal;Kurs;Belopp;Transaktionsvaluta;Courtage;Valutakurs;Instrumentvaluta;ISIN;Resultat
+2026-11-20;9999999;Köp;Testbolaget Inc;10;101,5;-10627,39;SEK;48,67;10,422385;USD;US00000000A7;
+2026-11-04;9999999;Sälj;Exempelrederiet ASA;-50;160,2;8337,92;SEK;8,40;1,041987;NOK;NO0000000013;1234,567891
+2026-10-30;9999999;Utdelning;Exempelrederiet ASA;300;3,25;1015,17;SEK;;;NOK;NO0000000013;
+2026-10-30;9999999;Utländsk källskatt;Utdelning EXR.OL 3.25 NOK/aktie 25%;300;;-253,79;SEK;;;;NO0000000013;
+2026-10-25;9999999;Insättning;Direktinsättning via Swish;;;5000;SEK;;;;;
+2026-09-16;9999999;Intern överföring;Överföring till Avanzakonto 1234567;;;-1000;SEK;;;;;
+2026-09-15;9999999;Intern överföring;Överföring från Avanzakonto 1234567;;;2500;SEK;;;;;
+2026-08-01;9999999;Uttag;Uttag till 12345678901;;;-3000;SEK;;;;;
+2026-07-01;9999999;Utlåningsränta;;;;-1,5;SEK;;;;;
